@@ -1,0 +1,7 @@
+{
+  "name": "Nexis Global Development Media",
+  "description": "A comprehensive media portal for urban planners, regional developers, and rural strategists, featuring AI-powered news analysis and interactive development metrics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
